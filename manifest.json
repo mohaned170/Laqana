@@ -1,1 +1,17 @@
-{"id":"/Laqana/","name":"استكشف لقانة","short_name":"لقانة","start_url":"https://mohaned170.github.io/Laqana/","scope":"https://mohaned170.github.io/Laqana/","display":"standalone","orientation":"portrait","background_color":"#f6f6f7","theme_color":"#5c0000","lang":"ar","dir":"rtl","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{
+  "id": "/Laqana/",
+  "name": "استكشف لقانة",
+  "short_name": "لقانة",
+  "start_url": "https://mohaned170.github.io/Laqana/",
+  "scope": "https://mohaned170.github.io/Laqana/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#c81f1f",
+  "theme_color": "#c81f1f",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
